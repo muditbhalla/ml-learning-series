@@ -1,4 +1,4 @@
-# 📦 Dataset — `indie_games.csv`
+# Dataset — `indie_games.csv`
 
 The raw dataset file is **not included** in this repository.
 
