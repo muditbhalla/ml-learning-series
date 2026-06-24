@@ -42,7 +42,4 @@ print("Dataset generated:", df.shape)
 
 Place the generated (or obtained) `indie_games.csv` in this `data/` folder before running the notebook.
 
----
-
-> ⚠️ Never commit large data files directly to Git.  
-> For datasets >10MB, use [Git LFS](https://git-lfs.github.com/) or host on Google Drive / Kaggle and link here.
+___
